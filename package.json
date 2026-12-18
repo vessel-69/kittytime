@@ -1,0 +1,17 @@
+{
+  "name": "kittytime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kittytime — a self-hosted, WakaTime-compatible coding time tracker for Catalyst 2026 hackathon participants.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node --test test/",
+    "seed": "node scripts/seed.mjs"
+  }
+}

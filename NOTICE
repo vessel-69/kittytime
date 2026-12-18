@@ -1,0 +1,48 @@
+Kittytime is an independent implementation inspired by and compatible with
+Hack Club's Hackatime (https://github.com/hackclub/hackatime), which is
+licensed under the MIT License, Copyright (c) 2026 Hack Club.
+
+- The language catalog in data/languages.json is derived from Hackatime's
+  config/languages.yml and config/languages_custom.yml (MIT), which in turn is
+  derived from GitHub's linguist languages.yml (MIT, Copyright (c) 2017 GitHub,
+  Inc.).
+- The WakaTime heartbeat protocol, duration semantics (2-minute gap cap),
+  leaderboard eligibility rules and AI-credit curve were implemented from
+  observed behavior of Hackatime and its MIT-licensed source code.
+- The WakaTime name refers to WakaTime, Inc.; Kittytime is not affiliated with
+  WakaTime or Hack Club.
+- UI/UX, theme tokens and component layouts (neon theme: Spline Sans typography,
+  lime `#d7ff6a` primary, dark surface scale, marketing landing, sidebar app
+  shell, dashboard charts, leaderboard rows, profile, setup wizard and docs
+  layout) are modeled on Hackatime's frontend (MIT). Kittytime uses its own
+  branding and server-rendered implementation.
+- `public/fonts/spline-sans.woff2` is Spline Sans (Copyright 2018 The Spline
+  Sans Project Authors, SIL Open Font License 1.1), fetched from Hackatime's
+  bundled web font.
+- `public/images/editor-icons/*.png` are editor logos copied from Hackatime's
+  MIT-licensed assets; all editor names and logos are trademarks of their
+  respective owners and are used only to identify supported editors.
+
+Hackatime MIT License text:
+
+MIT License
+
+Copyright (c) 2026 Hack Club
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

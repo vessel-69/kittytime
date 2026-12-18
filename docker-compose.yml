@@ -1,0 +1,14 @@
+services:
+  kittytime:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:-http://localhost:3000}
+      ADMIN_EMAILS: ${ADMIN_EMAILS:-}
+    volumes:
+      - kittytime-data:/data
+
+volumes:
+  kittytime-data:
